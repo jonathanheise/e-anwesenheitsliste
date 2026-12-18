@@ -61,6 +61,8 @@ Die App verschickt keine E-Mails. Die Teilnehmenden senden das PDF selbst.
 
 ## Änderungen
 
+Alle Änderungen im Detail stehen im [CHANGELOG](CHANGELOG.md).
+
 | Version | Datum | Änderungen |
 |---|---|---|
 | 0.17 | 17.12.2026 | Feedback der Verwaltung: Standort als natives Auswahlfeld (Fehler auf dem iPhone behoben), Reha-Träger statt „Beginn der Maßnahme“, Beispiel für die Maßnahmennummer, ABU je Tag, Zusatzfeld im PDF grau hinterlegt, keine Zeitraum-Tabelle im PDF, neuer Dateiname |
